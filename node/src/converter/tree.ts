@@ -1,3 +1,4 @@
+import { convertString } from "../utils/values.js";
 import type { OperationResult } from "./operation.js";
 
 export type InsightType = "problem" | "decision";
@@ -18,6 +19,32 @@ export type KnowledgeTree = {
   segmentIds?: string[];
   children: KnowledgeTree[];
 };
+
+export function convertToKnowledgeTree(data: any): KnowledgeTree {
+  // Implement the conversion logic here if needed
+  return {
+    id: convertString(data.id),
+    name: convertString(data.name),
+    description: convertString(data.description),
+    type: isKnowledgeTreeType(data.type) ? convertString(data.type) as KnowledgeTreeType : "not found",
+    insightTypes: data?.insightTypes?.map(convertString) || [],
+    segmentIds: data?.segmentIds?.map(convertString) || [],
+    children: (data.children ?? []).map(convertToKnowledgeTree),
+  }
+}
+
+export function convertToSingleTree(data: any): KnowledgeTree {
+  // Implement the conversion logic here if needed
+  return {
+    id: convertString(data.id),
+    name: convertString(data.name),
+    description: convertString(data.description),
+    type: isKnowledgeTreeType(data.type) ? convertString(data.type) as KnowledgeTreeType : "not found",
+    insightTypes: data?.insightTypes?.map(convertString) || [],
+    segmentIds: data?.segmentIds?.map(convertString) || [],
+    children: [],
+  }
+}
 
 export function traverseTree(tree: KnowledgeTree, callback: (node: KnowledgeTree) => void) {
   callback(tree);

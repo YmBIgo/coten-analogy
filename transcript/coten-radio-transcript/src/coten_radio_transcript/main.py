@@ -1,3 +1,4 @@
+# uv run src/coten_radio_transcript/main.py
 import feedparser
 import requests
 import os
@@ -13,11 +14,13 @@ print("エピソード数:", len(feed.entries))
 entries = []
 
 for entry in feed.entries:
-    if ("67-" not in entry.title):
+    if ("64-" not in entry.title):
         continue
     print(entry.title)
     print(entry.enclosures[0].href)
-    entries.append([entry.title, entry.enclosures[0].href])
+    entries.append([entry.title, entry.enclosures[0].href, entry.summary])
+
+entries.reverse()
 
 print("抽出されたエピソード数:", len(entries))
 now = datetime.now()
@@ -31,3 +34,5 @@ for entry in entries:
     print(f"Downloading {entry[0]}...")
     with open(f"{folderPath}/{i}.mp3", "wb") as f:
         f.write(response.content)
+    with open(f"{folderPath}/{i}.txt", "w", encoding="utf-8") as f:
+        f.write(entry[0] + "\n" + entry[2])
