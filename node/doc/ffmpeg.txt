@@ -1,0 +1,7 @@
+## compress mp3 file
+
+ffmpeg -i seed/20261224005501/8.mp3 \
+  -ac 1 \
+  -ar 16000 \
+  -b:a 32k \
+  seed/20261224005501/8_compressed.mp3
