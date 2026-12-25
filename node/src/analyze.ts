@@ -118,6 +118,6 @@ ${JSON.stringify(analyze2Result, null, 2)}`;
     return;
   }
 }
-const filePath = "./data/20261224005501/1798105563810/knowledgeTree_31.json";
-const folderPath = "./data/20261224005501/1798105563810";
+const filePath = "./data/20261225204911/1798200508648/knowledgeTree_30.json";
+const folderPath = "./data/20261225204911/1798200508648";
 main(filePath, folderPath);

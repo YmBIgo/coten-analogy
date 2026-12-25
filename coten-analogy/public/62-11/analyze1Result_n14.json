@@ -1,0 +1,432 @@
+{
+  "problemNodeId": "n14",
+  "title": "リンカンにとっての奴隷制拡大の阻止",
+  "actors": [
+    "エイブラハム・リンカン",
+    "イリノイ州共和党",
+    "スティーブン・ダグラス"
+  ],
+  "problem": {
+    "description": "リンカンは奴隷制の拡大に強く反対したが、南部が奴隷制によって生活を成り立たせていることを理解し、既存の奴隷制は州権に属する制度として受け入れてきた。拡大を阻止することと、南部の既存制度への対応を区別する必要があった。",
+    "sourceNodeIds": [
+      "n14",
+      "n38"
+    ],
+    "basis": "speaker_view"
+  },
+  "goals": [
+    {
+      "description": "奴隷制の準州・西部への拡大を阻止し、全国化を防ぐ。",
+      "sourceNodeIds": [
+        "n14",
+        "n38",
+        "n40"
+      ],
+      "basis": "reported_fact"
+    },
+    {
+      "description": "自由労働の原理と合衆国の根本を守る。",
+      "sourceNodeIds": [
+        "n38",
+        "n41",
+        "n54"
+      ],
+      "basis": "reported_fact"
+    },
+    {
+      "description": "奴隷制問題を争点として政界に再進出し、ダグラスに対抗する。",
+      "sourceNodeIds": [
+        "n15",
+        "n18"
+      ],
+      "basis": "speaker_view"
+    }
+  ],
+  "background": [
+    {
+      "description": "イリノイ州には奴隷制について異なる思想を持つ人々がおり、州の政治争点が国全体の主要争点と重なる、奴隷制論争の前線だった。",
+      "sourceNodeIds": [
+        "n17"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "カンザス・ネブラスカ法によって住民主権に基づいてカンザスとネブラスカが決めてよいことになり、危機感を抱いた人々が共和党を結成した。",
+      "sourceNodeIds": [
+        "n31"
+      ],
+      "basis": "reported_fact"
+    },
+    {
+      "description": "リンカンは、建国の父たちに倣って奴隷制がいずれ平和的に消滅すると考えてきたが、現状はその期待と異なりつつあると手紙に記したという。",
+      "sourceNodeIds": [
+        "n48",
+        "n49"
+      ],
+      "basis": "reported_fact"
+    }
+  ],
+  "causes": [
+    {
+      "description": "ダグラスの住民主権論は準州への奴隷制導入を認めるものであり、リンカンは西部への拡大を放置すれば奴隷制の全国化につながると警告した。",
+      "sourceNodeIds": [
+        "n33",
+        "n38",
+        "n40"
+      ],
+      "basis": "reported_fact"
+    },
+    {
+      "description": "リンカンは、ドレッド・スコット判決によって奴隷所有者が準州だけでなくイリノイのような自由州にも奴隷を連れて合法的に生活できることになりかねないと問題視した。",
+      "sourceNodeIds": [
+        "n41"
+      ],
+      "basis": "reported_fact"
+    },
+    {
+      "description": "リンカンは手紙で、奴隷制が長く根を下ろして平和的解放の道を閉ざし、奴隷主たちが変更を認めようとしないと述べたという。",
+      "sourceNodeIds": [
+        "n49"
+      ],
+      "basis": "reported_fact"
+    }
+  ],
+  "constraints": [
+    {
+      "description": "南部の生活は奴隷制に依存しており、既存の制度は州権に属するものとして受け入れられてきた。",
+      "sourceNodeIds": [
+        "n14"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "奴隷制の全廃を公に唱えれば、パニックや支持の喪失、南部との武力闘争を意味するのではないかという反応を招くおそれがあった。",
+      "sourceNodeIds": [
+        "n52"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "ダグラスの住民主権論には納得感があり、自由州の制度と奴隷制の拡大は共存できるとする有力な対抗論が存在した。",
+      "sourceNodeIds": [
+        "n33"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "共和党は奴隷制拡大の阻止を掲げてリンカンを選んだため、その路線から後退して南北のバランスを取ることが難しかった。",
+      "sourceNodeIds": [
+        "n73"
+      ],
+      "basis": "speaker_view"
+    }
+  ],
+  "stakeholderInterests": [
+    {
+      "description": "南部の人々は奴隷制によって生活を成り立たせ、連邦に対する州の独立性を重視していたと説明されている。",
+      "sourceNodeIds": [
+        "n14",
+        "n39"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "ダグラスは住民主権を主張し、自由州の制度と奴隷制の拡大は共存できると考えていた。",
+      "sourceNodeIds": [
+        "n33",
+        "n38"
+      ],
+      "basis": "reported_fact"
+    },
+    {
+      "description": "イリノイ州では、ダグラスの論調を阻止できなければ重大な事態になると懸念する人々が増えていたと話者は説明している。",
+      "sourceNodeIds": [
+        "n44",
+        "n46"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "サムナーのような急進派は、リンカンのやり方を後に不十分だと批判したと話者は述べている。",
+      "sourceNodeIds": [
+        "n55"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "リンカンは手紙で、黒人奴隷制が人間の向上への願いを奪い、鞭と鎖によって人々を扱うと非難した。",
+      "sourceNodeIds": [
+        "n50"
+      ],
+      "basis": "reported_fact"
+    }
+  ],
+  "solutions": [
+    {
+      "name": "選挙への挑戦を通じたダグラスへの対抗",
+      "status": "implemented",
+      "description": {
+        "description": "リンカンは奴隷制の拡大に反対して州議会選挙に立候補し、落選後は論争を再開して、1858年の連邦上院議員選挙に挑戦した。",
+        "sourceNodeIds": [
+          "n18",
+          "n21",
+          "n30"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "話者は、リンカンが奴隷制問題を掲げて政界に再進出し、ダグラスに反対することを政治的躍進の好機と見たと説明している。",
+          "sourceNodeIds": [
+            "n15",
+            "n18"
+          ],
+          "basis": "speaker_view"
+        },
+        {
+          "description": "話者は、奴隷制をこれ以上広げてはならないというリンカンの信念と、政治的な好機が合致したと考察している。",
+          "sourceNodeIds": [
+            "n20"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "話者の推察では、まず州議員になる段階を踏むことで、将来の連邦議会進出につながる立場を得ようとした。",
+          "sourceNodeIds": [
+            "n18",
+            "n19"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "intendedOutcomes": [
+        {
+          "description": "民主党勢力に対抗し、将来の連邦議員候補につながる立場を得る。",
+          "sourceNodeIds": [
+            "n18"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "actualOutcomes": [
+        {
+          "description": "州議会選挙で落選し、1858年の連邦上院議員選挙でもダグラスに敗れた。",
+          "sourceNodeIds": [
+            "n21",
+            "n56"
+          ],
+          "basis": "reported_fact"
+        }
+      ],
+      "sideEffects": [
+        {
+          "description": "上院選挙期間中は弁護士業ができず、敗北後は大きく落ち込んだという。",
+          "sourceNodeIds": [
+            "n56"
+          ],
+          "basis": "reported_fact"
+        }
+      ]
+    },
+    {
+      "name": "住民主権論への公開反論と奴隷制の倫理的批判",
+      "status": "implemented",
+      "description": {
+        "description": "リンカンはダグラスとの公開論争で住民主権論と自由社会・奴隷制の共存論に反論し、奴隷制を倫理と自由労働の原理に反するものとして批判した。一方、演説では南部の既存の奴隷制には手を出さず、拡大を防ぐと述べた。",
+        "sourceNodeIds": [
+          "n33",
+          "n38",
+          "n44",
+          "n45",
+          "n53",
+          "n54"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "話者は、リンカンがダグラスの論調を阻止しなければ重大な事態になると懸念する人々の意見を集約し、その論者になろうとしたと解釈している。",
+          "sourceNodeIds": [
+            "n44",
+            "n46"
+          ],
+          "basis": "speaker_view"
+        },
+        {
+          "description": "話者によれば、リンカンは個人的には奴隷制がいつかなくなることを望みつつも、支持を得るため、急進的と受け取られないよう公の発言を調整した。",
+          "sourceNodeIds": [
+            "n44",
+            "n47",
+            "n52"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "既存の南部の制度を州権上受け入れることと準州への拡大を区別し、後者は奴隷制の全国化と合衆国の根本への脅威につながると論じた。",
+          "sourceNodeIds": [
+            "n38",
+            "n40"
+          ],
+          "basis": "reported_fact"
+        },
+        {
+          "description": "独立宣言の平等原理と自由労働の原理を根拠に奴隷制を批判し、住民投票に委ねる議論が奴隷制への倫理的感覚を鈍らせると聴衆に訴えた。",
+          "sourceNodeIds": [
+            "n45",
+            "n53",
+            "n54"
+          ],
+          "basis": "reported_fact"
+        },
+        {
+          "description": "話者は、支持者の気持ちと世論を見ながら発言の時期や表現を調整することで、強い批判を急進的と受け取られない範囲で提示したと評価している。",
+          "sourceNodeIds": [
+            "n44",
+            "n46",
+            "n47"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "intendedOutcomes": [
+        {
+          "description": "住民主権による奴隷制拡大の容認に反対する人々の支持を集める。",
+          "sourceNodeIds": [
+            "n44",
+            "n46"
+          ],
+          "basis": "speaker_view"
+        },
+        {
+          "description": "聴衆に奴隷制を根源的な悪として捉える倫理的感覚を呼び戻す。",
+          "sourceNodeIds": [
+            "n53"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "actualOutcomes": [
+        {
+          "description": "7回の公開論争は全国的な注目を集め、話者によればリンカンは北部で人気を得て名を知られるようになった。",
+          "sourceNodeIds": [
+            "n33",
+            "n57"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "sideEffects": [
+        {
+          "description": "話者によれば、奴隷制を悪と呼ぶ主張は南部の人々には自分たちを悪者扱いするものと受け取られ、南部から反発を受けた。一方、後に急進派からは不十分と批判された。",
+          "sourceNodeIds": [
+            "n55"
+          ],
+          "basis": "speaker_view"
+        },
+        {
+          "description": "話者は、論争時の踏み込んだ発言が残ったままリンカンが大統領に当選し、南部から強く嫌われる状況になったと説明している。",
+          "sourceNodeIds": [
+            "n72"
+          ],
+          "basis": "speaker_view"
+        }
+      ]
+    },
+    {
+      "name": "共和党綱領による奴隷制の封じ込め",
+      "status": "implemented",
+      "description": {
+        "description": "共和党は1860年大統領選挙の綱領で、奴隷制の準州への拡大に反対する封じ込め政策を掲げた。ここでの実施は綱領への採用を指し、政策としての施行は入力情報からは確認できない。",
+        "sourceNodeIds": [
+          "n63"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "共和党はカンザス・ネブラスカ法への反対を背景に成立し、奴隷制の拡大阻止を路線としていた。",
+          "sourceNodeIds": [
+            "n31",
+            "n73"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "準州への奴隷制拡大に反対することで、その広がりを封じ込める方針だった。",
+          "sourceNodeIds": [
+            "n63"
+          ],
+          "basis": "inference"
+        }
+      ],
+      "intendedOutcomes": [
+        {
+          "description": "奴隷制の準州への拡大を阻止する。",
+          "sourceNodeIds": [
+            "n63"
+          ],
+          "basis": "reported_fact"
+        }
+      ],
+      "actualOutcomes": [],
+      "sideEffects": []
+    }
+  ],
+  "overallOutcomes": [
+    {
+      "description": "リンカンは州議会選挙と連邦上院議員選挙に敗れたが、1860年に共和党の全国党大会で大統領候補に指名され、その後大統領に当選した。",
+      "sourceNodeIds": [
+        "n21",
+        "n56",
+        "n58",
+        "n72"
+      ],
+      "basis": "reported_fact"
+    },
+    {
+      "description": "話者は、ダグラスとの論争での戦いぶりが、リンカンを共和党の大統領候補に推す評価につながったと説明している。",
+      "sourceNodeIds": [
+        "n57",
+        "n58"
+      ],
+      "basis": "speaker_view"
+    }
+  ],
+  "unresolvedProblems": [
+    {
+      "description": "リンカンは、国家が半ば奴隷制、半ば自由のまま存続できるかを当面の重い政治的問題として手紙に記したという。",
+      "sourceNodeIds": [
+        "n48",
+        "n51"
+      ],
+      "basis": "reported_fact"
+    },
+    {
+      "description": "奴隷制拡大への反対を維持する一方、南部からの反発と急進派からの不十分という批判が残った。",
+      "sourceNodeIds": [
+        "n55",
+        "n73"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "封じ込め綱領の採用によって、実際に準州への奴隷制拡大が阻止されたかどうかは、入力情報からは判断できない。",
+      "sourceNodeIds": [
+        "n63"
+      ],
+      "basis": "inference"
+    }
+  ],
+  "uncertainties": [
+    "リンカンが州議会選挙に立候補した制度上の理由は、本人の説明ではなく話者の推察である。",
+    "弁護士の依頼人がリンカンに奴隷制問題への対応を実際に求めたかは確認されていない。",
+    "リンカンが政界再進出の当初から大統領を目指していたかについて、話者は記録がなく分からないと断っている。",
+    "入力情報は1860年の共和党綱領の採用を述べているが、封じ込め政策の施行や、その奴隷制拡大への実際の効果を示していない。"
+  ]
+}

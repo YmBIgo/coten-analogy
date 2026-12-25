@@ -3,6 +3,14 @@ export type BusinessData = typeof import('../public/66-3/analyze3Result_n1.json'
 
 export const cases = [
   {
+    id: '62-11',
+    title: 'リンカンにとっての奴隷制拡大の阻止',
+    problemNodeId: 'n14',
+    historyLabel: 'アメリカ合衆国　/　エイブラハム・リンカン',
+    businessLabel: 'リンカンの奴隷制拡大阻止から考える',
+    illustration: 'lincoln',
+  },
+  {
     id: '66-3',
     title: '独裁を忌避するローマでの統治の課題',
     problemNodeId: 'n1',
@@ -30,6 +38,8 @@ export interface Data {
 
 // 経営事例の抽象化された参照名と、歴史事例に記載された施策名を対応させる。
 const historicalNames: Record<string, string> = {
+  '介入範囲を区分した公開反論と倫理的批判': '住民主権論への公開反論と奴隷制の倫理的批判',
+  '拡大阻止方針の政治綱領への組み込み': '共和党綱領による奴隷制の封じ込め',
   '権限の返上と再付与': '権力と軍の返上宣言、再付与',
   '既存権限の段階的な集積': '終身独裁官とならず、既存の権限を段階的に集める',
   '既存機関の存続と構成の縮小': '元老院との共存と議席削減',

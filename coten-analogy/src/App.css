@@ -7,6 +7,9 @@
 .rome {
   --illustration: url('./assets/rome.webp');
 }
+.lincoln {
+  --illustration: url('./assets/lincoln.webp');
+}
 .kamakura {
   --illustration: url('./assets/kamakura.webp');
 }

@@ -6,7 +6,7 @@ cd transcript/coten-radio-transcript
 uv run src/coten_radio_transcript/main.py
 ```
 
-2 : transcript/coten-radio-transcript/seed/[newID] のフォルダを、node/seed に貼り付け
+2 : transcript/coten-radio-transcript/seed/[newID] のフォルダを、node/seed に貼り付け、node/data/[newID]フォルダを新規作成
 
 3 : node/src/transcribe.ts の filePath, title, description, outputFilePath を編集し以下を実行
 

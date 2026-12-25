@@ -79,7 +79,7 @@ ${segment}`
     await fs.writeFile(`${folderPath}/${now}/knowledgeTree_${index}.json`, JSON.stringify(knowledgeTree, null, 2));
   }
 }
-const title = "【64-12】辞表？西郷が？バグだらけの明治政府β版 〜征韓論をめぐる亀裂〜【COTEN RADIO 西郷隆盛編12】";
-const filePath = "./data/20261224230019/11.txt";
-const folderPath = "./data/20261224230019";
+const title = "黙れダグラス！無名弁護士リンカンの挑戦状 〜全米を分つ奴隷制拡大論争〜【COTEN RADIO リンカン編11】";
+const filePath = "./data/20261225204911/10.txt";
+const folderPath = "./data/20261225204911";
 main(title, filePath, folderPath);
