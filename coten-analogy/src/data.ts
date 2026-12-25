@@ -1,7 +1,29 @@
-export type HistoryData = typeof import('../public/66/analyze1Result_n1.json')
-export type BusinessData = typeof import('../public/66/analyze3Result_n1.json')
+export type HistoryData = typeof import('../public/66-3/analyze1Result_n1.json')
+export type BusinessData = typeof import('../public/66-3/analyze3Result_n1.json')
+
+export const cases = [
+  {
+    id: '66-3',
+    title: '独裁を忌避するローマでの統治の課題',
+    problemNodeId: 'n1',
+    historyLabel: '古代ローマ　/　アウグストゥス',
+    businessLabel: 'アウグストゥスの統治から考える',
+    illustration: 'rome',
+  },
+  {
+    id: '67-2',
+    title: '北条泰時が直面した創業世代の不在と有力御家人への対応',
+    problemNodeId: 'yasutoki-succession-governance-problem',
+    historyLabel: '鎌倉幕府　/　北条泰時',
+    businessLabel: '北条泰時の幕府運営から考える',
+    illustration: 'kamakura',
+  },
+]
+
+export type CaseInfo = typeof cases[number]
 
 export interface Data {
+  info: CaseInfo
   history: HistoryData
   business: BusinessData
 }
@@ -14,6 +36,10 @@ const historicalNames: Record<string, string> = {
   '既存機関外への役割配分': '騎士階級から新しい役職に任命する',
   '関係者の要請を介した権限受容': '関係者からの要請を待って権限を受け入れる',
   '既存公職の継続保有': 'コンスルの連続就任',
+  '影響力を補完する共同運営': '北条時房を連署に置く二重体制',
+  '議決と裁判を担う合議の制度化': '評定衆の設置',
+  '共通の判断基準と禁止行為の明文化': '御成敗式目の制定',
+  '現場への介入と事後処分の分離': '三浦・小山両家の騒ぎへの使者派遣と処分',
 }
 
 export function historyIndex(history: HistoryData, reference: string) {
@@ -27,13 +53,13 @@ async function readJson<T>(caseId: string, file: string): Promise<T> {
   return response.json()
 }
 
-export async function loadData(caseId: string): Promise<Data> {
+export async function loadData(info: CaseInfo): Promise<Data> {
   const [history, business] = await Promise.all([
-    readJson<HistoryData>(caseId, 'analyze1Result_n1.json'),
-    readJson<BusinessData>(caseId, 'analyze3Result_n1.json'),
+    readJson<HistoryData>(info.id, `analyze1Result_${info.problemNodeId}.json`),
+    readJson<BusinessData>(info.id, `analyze3Result_${info.problemNodeId}.json`),
   ])
-  if (history.problemNodeId !== business.sourceProblemNodeId) {
+  if (history.problemNodeId !== info.problemNodeId || history.problemNodeId !== business.sourceProblemNodeId) {
     throw new Error('参照元の課題が一致しません')
   }
-  return { history, business }
+  return { info, history, business }
 }

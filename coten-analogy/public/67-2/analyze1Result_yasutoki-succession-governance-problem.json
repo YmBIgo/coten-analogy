@@ -1,0 +1,422 @@
+{
+  "problemNodeId": "yasutoki-succession-governance-problem",
+  "title": "北条泰時が直面した創業世代の不在と有力御家人への対応",
+  "actors": [
+    "北条泰時",
+    "北条時房",
+    "有力御家人",
+    "東国の御家人",
+    "西国の御家人"
+  ],
+  "problem": {
+    "description": "北条泰時は、幕府の創業世代がいなくなる中、有力御家人に一方的に命令できない立場で幕府を運営し、東国武士の行為を規制して立場の弱い西国の御家人も保護する必要に直面した。",
+    "sourceNodeIds": [
+      "yasutoki-succession-governance-problem"
+    ],
+    "basis": "speaker_view"
+  },
+  "goals": [
+    {
+      "description": "創業世代の権威に頼らず幕府を運営し、有力御家人をまとめる。",
+      "sourceNodeIds": [
+        "founding-generation-loss-view",
+        "yasutoki-succession-governance-problem"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "東国武士による権利侵害を抑え、立場の弱い西国の御家人を同じ御家人として保護する。",
+      "sourceNodeIds": [
+        "western-gokenin-protection-problem",
+        "yasutoki-go-seibai-shikimoku"
+      ],
+      "basis": "speaker_view"
+    }
+  ],
+  "background": [
+    {
+      "description": "幕府のブレーンだった大江広元と北条政子が亡くなった。話者は、両者を発言に人々が耳を傾ける創業期の人物と位置づけている。",
+      "sourceNodeIds": [
+        "oe-masako-deaths"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "泰時の就任時には北条一族内に一悶着があったが、四代将軍を置き、泰時が執権となることで収まった。以前の十三人の合議に加わった有力御家人には殺された者もいたが、有力御家人はなお多く残っていた。",
+      "sourceNodeIds": [
+        "yasutoki-accession-and-gokenin"
+      ],
+      "basis": "reported_fact"
+    },
+    {
+      "description": "承久の乱後、東国武士は西国に土地を恩賞として得るなどし、地頭に任じられた者もいた。",
+      "sourceNodeIds": [
+        "jokyu-rewards-eastern-warriors-western-land"
+      ],
+      "basis": "reported_fact"
+    },
+    {
+      "description": "式目以前の幕府は、判断の際に先例や慣習に従って運営されていた。",
+      "sourceNodeIds": [
+        "pre-shikimoku-precedent-custom"
+      ],
+      "basis": "reported_fact"
+    }
+  ],
+  "causes": [
+    {
+      "description": "人々を従わせる権威を持った創業世代がいなくなり、カリスマ的な創業者に頼らない運営が必要になった。",
+      "sourceNodeIds": [
+        "founding-generation-loss-view",
+        "oe-masako-deaths"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "西国の地頭となった東国武士の中には、過剰に金を徴収したり、受け取った年貢を未納と主張したりする者がいた。",
+      "sourceNodeIds": [
+        "eastern-warrior-western-exactions"
+      ],
+      "basis": "reported_fact"
+    }
+  ],
+  "constraints": [
+    {
+      "description": "泰時には、多くの有力御家人に一方的に命令できるだけの力がなかった。",
+      "sourceNodeIds": [
+        "yasutoki-succession-governance-problem",
+        "rensho-created-under-yasutoki"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "御家人には血筋・所領・兵力の差があっても、建前上は同じ主君に仕える同輩だった。話者によれば、泰時が執権として威張れば反発され、殺される可能性もあった。",
+      "sourceNodeIds": [
+        "gokenin-formal-equality-and-regent-constraints"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "話者は、泰時が将軍家にはなれず、北条政子のようなカリスマ性も持ち得ないと自覚していたのではないかと推測している。",
+      "sourceNodeIds": [
+        "yasutoki-awareness-authority-limits"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "幼い将軍の三寅は権力を持っていなかったと説明されている。",
+      "sourceNodeIds": [
+        "hyojoshu-members-shogun"
+      ],
+      "basis": "reported_fact"
+    },
+    {
+      "description": "合議の仕組みを設けても、武士がすぐにそれに従うとは限らず、話者は紛争相手を直ちに殺すという選択肢もあったと論じている。",
+      "sourceNodeIds": [
+        "warrior-institution-compliance-problem"
+      ],
+      "basis": "speaker_view"
+    }
+  ],
+  "stakeholderInterests": [
+    {
+      "description": "泰時には、有力御家人の協力を得つつ、自身の執権としての地位を保つ必要があった。",
+      "sourceNodeIds": [
+        "rensho-created-under-yasutoki",
+        "gokenin-formal-equality-and-regent-constraints"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "西国の御家人は立場が弱く、東国武士による権利侵害からの保護を必要としていた。",
+      "sourceNodeIds": [
+        "western-gokenin-protection-problem",
+        "eastern-warrior-western-exactions"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "西国の地頭となった東国武士の一部は、金や年貢を過剰に徴収していた。",
+      "sourceNodeIds": [
+        "eastern-warrior-western-exactions"
+      ],
+      "basis": "reported_fact"
+    }
+  ],
+  "solutions": [
+    {
+      "name": "北条時房を連署に置く二重体制",
+      "status": "implemented",
+      "description": {
+        "description": "執権を支える連署を置き、義時の弟で年配の北条時房を起用した。連署は執権に連なって署名し、副執権のような役割を担った。",
+        "sourceNodeIds": [
+          "rensho-created-under-yasutoki",
+          "tokifusa-rensho-standard",
+          "rensho-role-and-authority"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "泰時には有力御家人に一方的に命令する力が不足していた。",
+          "sourceNodeIds": [
+            "rensho-created-under-yasutoki"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "年配者の影響力を借りて人々に従ってもらいながら、その人物に権力を渡さず、泰時自身は執権の地位を保つという二重体制だったと話者は説明する。",
+          "sourceNodeIds": [
+            "rensho-created-under-yasutoki"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "intendedOutcomes": [
+        {
+          "description": "有力御家人の協力を得ながら泰時が執権の地位を維持する。",
+          "sourceNodeIds": [
+            "rensho-created-under-yasutoki"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "actualOutcomes": [
+        {
+          "description": "話者によれば、泰時と時房は約16年間にわたって幕府を運営した。",
+          "sourceNodeIds": [
+            "yasutoki-tokifusa-joint-stability"
+          ],
+          "basis": "reported_fact"
+        },
+        {
+          "description": "比較的若い得宗家の人物が執権、得宗家以外の北条家の年配者が連署を務める形が、泰時の時代から標準的な形として築かれていったと説明されている。",
+          "sourceNodeIds": [
+            "tokifusa-rensho-standard"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "sideEffects": []
+    },
+    {
+      "name": "評定衆の設置",
+      "status": "implemented",
+      "description": {
+        "description": "十三人の合議に似た合議を公的機関として制度化し、評定会議を幕府の主要機能に組み込んだ。評定衆は最高議決機関として訴訟も裁いた。",
+        "sourceNodeIds": [
+          "yasutoki-hyojoshu-establishment",
+          "hyojoshu-thirteen-comparison"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "創業世代がいなくなる中で、有力御家人をまとめて幕府を運営する必要があった。",
+          "sourceNodeIds": [
+            "founding-generation-loss-view",
+            "yasutoki-succession-governance-problem"
+          ],
+          "basis": "inference"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "有力者が集まる従来の合議とは異なり、公的機関の評定会議に議決と訴訟裁判を組み込んだ。発足当初は評定衆11人に泰時と時房を加えた13人で合議した。",
+          "sourceNodeIds": [
+            "hyojoshu-thirteen-comparison",
+            "hyojoshu-members-shogun",
+            "yasutoki-hyojoshu-establishment"
+          ],
+          "basis": "reported_fact"
+        }
+      ],
+      "intendedOutcomes": [
+        {
+          "description": "合議によって幕府の意思決定や訴訟の裁判を行う。",
+          "sourceNodeIds": [
+            "yasutoki-hyojoshu-establishment"
+          ],
+          "basis": "inference"
+        }
+      ],
+      "actualOutcomes": [
+        {
+          "description": "発足当初の評定衆には、以前の十三人の合議にも参加した重鎮の三浦義村が含まれていた。",
+          "sourceNodeIds": [
+            "initial-hyojoshu-eleven"
+          ],
+          "basis": "reported_fact"
+        }
+      ],
+      "sideEffects": []
+    },
+    {
+      "name": "御成敗式目の制定",
+      "status": "implemented",
+      "description": {
+        "description": "泰時は律令制とは別に、将軍の家臣である御家人に適用する明文化された規範として御成敗式目を制定した。所領や裁判に関する規定が全体の約3分の1を占めたと説明されている。",
+        "sourceNodeIds": [
+          "yasutoki-go-seibai-shikimoku",
+          "shikimoku-and-ritsuryo",
+          "shikimoku-land-litigation-provisions"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "創業世代のカリスマに頼った統治ができなくなる中、先例や慣習による判断に代わって物事をルール化する必要があったと話者は説明する。",
+          "sourceNodeIds": [
+            "yasutoki-go-seibai-shikimoku",
+            "pre-shikimoku-precedent-custom"
+          ],
+          "basis": "speaker_view"
+        },
+        {
+          "description": "立場の弱い西国の御家人を保護するため、東国の御家人にも禁止される行為を明確にする必要があった。",
+          "sourceNodeIds": [
+            "yasutoki-go-seibai-shikimoku",
+            "western-gokenin-protection-problem"
+          ],
+          "basis": "speaker_view"
+        },
+        {
+          "description": "話者は、明文化された規範に頼ることが泰時自身の身を守るためでもあったと述べている。",
+          "sourceNodeIds": [
+            "yasutoki-go-seibai-shikimoku"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "御家人に適用する禁止行為や所領・裁判の規定を明文化し、判断の基準とする。",
+          "sourceNodeIds": [
+            "yasutoki-go-seibai-shikimoku",
+            "shikimoku-land-litigation-provisions"
+          ],
+          "basis": "inference"
+        },
+        {
+          "description": "同じ主君に仕える同輩としての御家人が、明文化された共通規範に基づいて合議する形を作ろうとしたのではないか、という見方が紹介されている。",
+          "sourceNodeIds": [
+            "shikimoku-common-norm-deliberation-view"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "intendedOutcomes": [
+        {
+          "description": "東国御家人の行為を規制し、西国御家人を保護する。",
+          "sourceNodeIds": [
+            "yasutoki-go-seibai-shikimoku",
+            "western-gokenin-protection-problem"
+          ],
+          "basis": "speaker_view"
+        },
+        {
+          "description": "御家人が共通の規範に基づき合議できる形を作る。",
+          "sourceNodeIds": [
+            "shikimoku-common-norm-deliberation-view"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "actualOutcomes": [
+        {
+          "description": "話者は、御成敗式目も現代の法治国家の基準と比べれば十分に機能していなかったと考察する一方、当時はルールがない状態より機能していると認識されていたのではないかと推測している。",
+          "sourceNodeIds": [
+            "shikimoku-functioning-view"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "sideEffects": []
+    },
+    {
+      "name": "三浦・小山両家の騒ぎへの使者派遣と処分",
+      "status": "implemented",
+      "description": {
+        "description": "下馬橋付近で三浦・小山両家の対立が拡大した際、執権は使者を派遣し、翌日に両家を呼び出して処分を下したと話者は語っている。",
+        "sourceNodeIds": [
+          "miura-oyama-confrontation",
+          "regent-intervention-miura-oyama"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "両家の人々が罵り合い、縁者や無関係の人々も刀を持って集まるなど、騒ぎが拡大した。",
+          "sourceNodeIds": [
+            "miura-oyama-confrontation"
+          ],
+          "basis": "reported_fact"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "使者を現場に派遣して騒ぎを収め、翌日に当事者を呼び出して処分した。",
+          "sourceNodeIds": [
+            "regent-intervention-miura-oyama"
+          ],
+          "basis": "reported_fact"
+        }
+      ],
+      "intendedOutcomes": [
+        {
+          "description": "両家の騒ぎを収める。",
+          "sourceNodeIds": [
+            "regent-intervention-miura-oyama"
+          ],
+          "basis": "inference"
+        }
+      ],
+      "actualOutcomes": [
+        {
+          "description": "話者によれば、使者の派遣によって騒ぎは収まり、翌日に両家への処分が行われた。",
+          "sourceNodeIds": [
+            "regent-intervention-miura-oyama"
+          ],
+          "basis": "reported_fact"
+        }
+      ],
+      "sideEffects": []
+    }
+  ],
+  "overallOutcomes": [
+    {
+      "description": "話者によれば、泰時の治世である1224年から1242年までは大きな抗争や内戦がなく、比較的安定していた。話者は御成敗式目の制定など泰時の取り組みや、泰時・時房の共同運営が安定につながったと捉えている。",
+      "sourceNodeIds": [
+        "yasutoki-period-stability",
+        "yasutoki-tokifusa-joint-stability"
+      ],
+      "basis": "speaker_view"
+    }
+  ],
+  "unresolvedProblems": [
+    {
+      "description": "合議制度を設けても武士が直ちに従うとは限らなかった。三浦・小山両家の騒ぎは、話者がその例として挙げている。",
+      "sourceNodeIds": [
+        "warrior-institution-compliance-problem",
+        "miura-gebabashi-revelry",
+        "miura-oyama-confrontation"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "連署が実際に執権とどの程度異なる権力を持っていたかについては、両者の権力はあまり変わらなかったのではないかとする学者の見方も紹介されている。",
+      "sourceNodeIds": [
+        "rensho-role-and-authority"
+      ],
+      "basis": "speaker_view"
+    }
+  ],
+  "uncertainties": [
+    "御成敗式目によって西国御家人への権利侵害が実際にどの程度抑えられたかは、入力情報からは分からない。",
+    "泰時の治世の安定を、連署・評定衆・御成敗式目など個別の施策にどの程度帰属できるかは分からない。",
+    "三浦・小山両家の事件では、書き起こしが執権を「安村」と呼ぶ一方、先行する説明では当時の執権は北条泰時とされている。処分の具体的内容も示されていない。",
+    "泰時自身が権威の限界をどの程度自覚し、共通規範による合議を意図していたかは、話者の推測として示されている。"
+  ]
+}

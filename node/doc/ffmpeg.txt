@@ -1,7 +1,7 @@
 ## compress mp3 file
 
-ffmpeg -i seed/20261224235449/3.mp3 \
+ffmpeg -i seed/20261224230019/11.mp3 \
   -ac 1 \
   -ar 16000 \
   -b:a 32k \
-  seed/20261224235449/3_compressed.mp3
+  seed/20261224230019/11_compressed.mp3

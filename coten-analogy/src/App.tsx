@@ -1,7 +1,7 @@
 import { BrowserRouter, Link, Route, Routes, useLocation, useParams } from 'react-router'
 import { useEffect, useState } from 'react'
 import { ArrowRight, BriefcaseBusiness, Landmark, LibraryBig, RefreshCw } from 'lucide-react'
-import { loadData, type Data } from './data'
+import { cases, loadData, type CaseInfo, type Data } from './data'
 import History from './History'
 import Business from './Business'
 import './App.css'
@@ -16,32 +16,34 @@ function Home() {
       </header>
       <main className="wrap">
         <h1>事例一覧</h1>
-        <Link className="hero case-link" to="/case/66">
-          <div className="intro">
-            <div className="eyebrow">COTEN RADIO 第66回</div>
-            <h2>独裁を忌避するローマでの統治の課題</h2>
-            <span>事例を見る<ArrowRight /></span>
-          </div>
-        </Link>
+        {cases.map(info => (
+          <Link key={info.id} className={`hero case-link ${info.illustration}`} to={`/case/${info.id}`}>
+            <div className="intro">
+              <div className="eyebrow">COTEN RADIO 第{info.id}回</div>
+              <h2>{info.title}</h2>
+              <span>事例を見る<ArrowRight /></span>
+            </div>
+          </Link>
+        ))}
       </main>
     </div>
   )
 }
 
-function CasePage({ caseId }: { caseId: string }) {
+function CasePage({ info }: { info: CaseInfo }) {
   const { hash } = useLocation()
   const [data, setData] = useState<Data>()
   const [failed, setFailed] = useState(false)
 
   useEffect(() => {
     let active = true
-    loadData(caseId).then(result => {
+    loadData(info).then(result => {
       if (active) setData(result)
     }).catch(() => {
       if (active) setFailed(true)
     })
     return () => { active = false }
-  }, [caseId])
+  }, [info])
 
   const [page, first, second] = hash.slice(1).split('/')
   const business = page === 'business'
@@ -53,7 +55,7 @@ function CasePage({ caseId }: { caseId: string }) {
   }, [business, problemIndex])
 
   return (
-    <div className={business ? 'business' : 'history'}>
+    <div className={business ? 'business' : `history ${info.illustration}`}>
       <header>
         <div className="wrap masthead">
           <Link className="brand" to="/"><LibraryBig />歴史から学ぶ現代経営</Link>
@@ -61,7 +63,7 @@ function CasePage({ caseId }: { caseId: string }) {
             <Link to="#history" aria-current={!business ? 'page' : undefined}><Landmark />歴史事例</Link>
             <Link to="#business" aria-current={business ? 'page' : undefined}><BriefcaseBusiness />経営課題ケース</Link>
           </nav>
-          <span className="episode">COTEN RADIO <b>第{caseId}回</b></span>
+          <span className="episode">COTEN RADIO <b>第{info.id}回</b></span>
         </div>
       </header>
       <main className="wrap">
@@ -82,7 +84,8 @@ function CasePage({ caseId }: { caseId: string }) {
 
 function CaseRoute() {
   const { caseId } = useParams()
-  return caseId && /^\d+$/.test(caseId) ? <CasePage key={caseId} caseId={caseId} /> : <NotFound />
+  const info = cases.find(item => item.id === caseId)
+  return info ? <CasePage key={info.id} info={info} /> : <NotFound />
 }
 
 function NotFound() {

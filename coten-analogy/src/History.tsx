@@ -46,7 +46,7 @@ export default function History({ data, solutionIndex }: { data: Data; solutionI
 
   return (
     <>
-      <Hero label="古代ローマ　/　アウグストゥス" title={history.title}>
+      <Hero label={data.info.historyLabel} title={history.title}>
         <Statements items={[history.problem]} />
       </Hero>
       <Sections sections={[

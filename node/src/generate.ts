@@ -79,7 +79,7 @@ ${segment}`
     await fs.writeFile(`${folderPath}/${now}/knowledgeTree_${index}.json`, JSON.stringify(knowledgeTree, null, 2));
   }
 }
-const title = "【66-4】私はみんなの第一人者！アウグストゥスの巧妙な長期支配戦略【COTEN RADIO 帝政ローマ編4】";
-const filePath = "./data/20261224235449/3.txt";
-const folderPath = "./data/20261224235449";
+const title = "【64-12】辞表？西郷が？バグだらけの明治政府β版 〜征韓論をめぐる亀裂〜【COTEN RADIO 西郷隆盛編12】";
+const filePath = "./data/20261224230019/11.txt";
+const folderPath = "./data/20261224230019";
 main(title, filePath, folderPath);

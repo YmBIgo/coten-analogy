@@ -4,7 +4,7 @@ import { openAIClient } from "./llm/openai.js";
 import { ABSTRACT_PROBLEM_PROMPT, EXTRACT_ANALOGY_PROMPT, EXTRACT_PROBLEM_STRUCTURE_PROMPT } from "./prompt/analyze.js";
 import { convertToAbstractResult, convertToAnalysisResult } from "./converter/analysis.js";
 
-const MIN_CHILDREN_NODES = 10;
+const MIN_CHILDREN_NODES = 30;
 
 async function main(filePath: string, folderPath: string) {
   let knowledgeTree = {} as KnowledgeTree;
@@ -118,6 +118,6 @@ ${JSON.stringify(analyze2Result, null, 2)}`;
     return;
   }
 }
-const filePath = "./data/20261224235449/1798125039195/knowledgeTree_30.json";
-const folderPath = "./data/20261224235449/1798125039195";
+const filePath = "./data/20261224005501/1798105563810/knowledgeTree_31.json";
+const folderPath = "./data/20261224005501/1798105563810";
 main(filePath, folderPath);

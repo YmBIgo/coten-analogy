@@ -27,7 +27,7 @@ export default function Business({ data, problemIndex, solutionIndex }: {
           </Link>
         ))}
       </nav>
-      <Hero label="アウグストゥスの統治から考える" title={
+      <Hero label={data.info.businessLabel} title={
         titleParts.map(part => <span key={part}>{part}</span>)
       }>
         <p>{problem.description}</p>

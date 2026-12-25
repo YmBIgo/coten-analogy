@@ -164,9 +164,9 @@ async function main(filePath: string, title: string, description: string, output
 }
 
 // to change target file, please edit filepath and title and description and outputFilePath accordingly
-const filePath = "seed/20261224235449/3_compressed.mp3";
-const title = "【66-4】私はみんなの第一人者！アウグストゥスの巧妙な長期支配戦略【COTEN RADIO 帝政ローマ編4】";
-const description = "皇帝に至るパッチワーク／プリンケプスへ／称号はアウグストゥス／複雑な権力の付与／独裁とは何かを考え直す／アウグストゥスについて";
-const outputFilePath = `data/20261224235449/3.txt`;
+const filePath = "seed/20261224230019/11_compressed.mp3";
+const title = "【64-12】辞表？西郷が？バグだらけの明治政府β版 〜征韓論をめぐる亀裂〜【COTEN RADIO 西郷隆盛編12】";
+const description = "主要陣は海外視察に、「留守」政府の改革／久光と西郷のわだかまり／征韓論と西郷の心中／上奏を巡る命がけのやりとり／薩摩勢大勢辞職、高まる氏族の不満";
+const outputFilePath = `data/20261224230019/11.txt`;
 
 main(filePath, title, description, outputFilePath).catch(console.error);
