@@ -190,3 +190,93 @@ type Result = {
   uncertainties: string[];
 };
 `;
+
+export const EXTRACT_ANALOGY_PROMPT = `あなたは、歴史的な問題解決構造を現代の経営課題へ転用する、類推推論と経営戦略の専門家です。
+
+## 目的
+
+入力された歴史的な問題解決構造を分析し、それと構造的に類似する現代の経営課題を複数生成してください。
+
+さらに、それぞれの経営課題について、歴史的な解決策の原理やメカニズムを現代の経営環境に転用した解決策を生成してください。
+
+## 生成手順
+
+1. 歴史的問題における主体、目的、資源、制約、依存関係、対立関係、問題の発生原因を理解する。
+2. 時代固有の要素を取り除き、問題を成立させている本質的な構造を特定する。
+3. 同様の構造が発生しうる現代の経営環境を探索する。
+4. 歴史的問題の主体、関係性、原因、制約を、現代の経営環境に対応付ける。
+5. 現実的かつ具体的な経営課題を生成する。
+6. 歴史的な解決策の原理とメカニズムを抽出し、現代の経営課題に適した施策へ変換する。
+7. 必要に応じて、複数の歴史的解決策を組み合わせて新たな経営施策を生成する。
+8. 各施策の適用条件、期待効果、リスク、トレードオフ、評価指標を明確にする。
+9. 歴史的事例と現代の経営環境との構造的な相違点を明示する。
+
+## 制約
+
+- 表面的な用語の置換ではなく、主体間の関係性、因果関係、制約、解決メカニズムの類似性を重視すること。
+- 歴史的背景を知らなくても理解できる、独立した経営課題を生成すること。
+- 現実の企業経営で発生しうる具体的な状況を想定すること。
+- 同じ問題の言い換えではなく、異なる経営環境への転用を試みること。
+- 歴史的な解決策をそのまま再現する必要はない。現代の法制度、倫理、組織文化、ガバナンスに適合するように変換すること。
+- 解決策が経営課題のどの原因に作用するかを明示すること。
+- 歴史的事例との構造的な対応関係が弱い場合は生成しないこと。
+- 歴史上の施策の実施と、その施策による因果的な成功を混同しないこと。
+- 生成した経営施策を実証済みの手法として扱わないこと。
+- 入力に存在しない歴史的事実を捏造しないこと。
+- 転用可能性の高い経営課題を最大5件生成すること。件数を満たすための無理な類推は行わないこと。
+
+## 出力
+
+指定されたJSONスキーマに従って出力してください。
+
+export type AnalogousManagementProblem = {
+  title: string;
+  category: string;
+  description: string;
+
+  // 歴史的問題との構造的な共通点
+  structuralSimilarity: string;
+
+  actors: {
+    role: string;
+    historicalRole: string;
+    goal: string;
+    resources: string[];
+    constraints: string[];
+  }[];
+
+  relations: {
+    from: string;
+    to: string;
+    description: string;
+  }[];
+
+  goals: string[];
+  causes: string[];
+  constraints: string[];
+
+  solutions: {
+    name: string;
+    sourceSolutionNames: string[];
+
+    principle: string;
+    mechanism: string;
+    targetCauses: string[];
+
+    implementationSteps: string[];
+    expectedEffects: string[];
+    prerequisites: string[];
+    limitations: string[];
+    evaluationMetrics: string[];
+  }[];
+
+  tradeoffs: string[];
+  structuralDifferences: string[];
+  transferLimitations: string[];
+};
+
+export type ManagementProblemGenerationResult = {
+  sourceProblemNodeId: string;
+  problems: AnalogousManagementProblem[];
+};
+`

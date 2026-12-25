@@ -162,3 +162,108 @@ export function convertToAbstractResult(obj: any): AbstractResult {
     uncertainties: (obj?.uncertainties || []).map(convertString)
   };
 }
+
+export type AnalogousManagementProblem = {
+  title: string;
+  category: string;
+  description: string;
+
+  // 歴史的問題との構造的な共通点
+  structuralSimilarity: string;
+
+  actors: {
+    role: string;
+    historicalRole: string;
+    goal: string;
+    resources: string[];
+    constraints: string[];
+  }[];
+
+  relations: {
+    from: string;
+    to: string;
+    description: string;
+  }[];
+
+  goals: string[];
+  causes: string[];
+  constraints: string[];
+
+  solutions: {
+    name: string;
+    sourceSolutionNames: string[];
+
+    principle: string;
+    mechanism: string;
+    targetCauses: string[];
+
+    implementationSteps: string[];
+    expectedEffects: string[];
+    prerequisites: string[];
+    limitations: string[];
+    evaluationMetrics: string[];
+  }[];
+
+  tradeoffs: string[];
+  structuralDifferences: string[];
+  transferLimitations: string[];
+};
+
+export type ManagementProblemGenerationResult = {
+  sourceProblemNodeId: string;
+  problems: AnalogousManagementProblem[];
+};
+
+export function convertToAnalogousManagementProblem(obj: any): AnalogousManagementProblem {
+  return {
+    title: convertString(obj?.title),
+    category: convertString(obj?.category),
+    description: convertString(obj?.description),
+
+    structuralSimilarity: convertString(obj?.structuralSimilarity),
+
+    actors: (obj?.actors || []).map((actor: any) => ({
+      role: convertString(actor?.role),
+      historicalRole: convertString(actor?.historicalRole),
+      goal: convertString(actor?.goal),
+      resources: (actor?.resources || []).map(convertString),
+      constraints: (actor?.constraints || []).map(convertString)
+    })),
+
+    relations: (obj?.relations || []).map((relation: any) => ({
+      from: convertString(relation?.from),
+      to: convertString(relation?.to),
+      description: convertString(relation?.description)
+    })),
+
+    goals: (obj?.goals || []).map(convertString),
+    causes: (obj?.causes || []).map(convertString),
+    constraints: (obj?.constraints || []).map(convertString),
+
+    solutions: (obj?.solutions || []).map((solution: any) => ({
+      name: convertString(solution?.name),
+      sourceSolutionNames: (solution?.sourceSolutionNames || []).map(convertString),
+
+      principle: convertString(solution?.principle),
+      mechanism: convertString(solution?.mechanism),
+      targetCauses: (solution?.targetCauses || []).map(convertString),
+
+      implementationSteps: (solution?.implementationSteps || []).map(convertString),
+      expectedEffects: (solution?.expectedEffects || []).map(convertString),
+      prerequisites: (solution?.prerequisites || []).map(convertString),
+      limitations: (solution?.limitations || []).map(convertString),
+      evaluationMetrics: (solution?.evaluationMetrics || []).map(convertString)
+    })),
+
+    tradeoffs: (obj?.tradeoffs || []).map(convertString),
+    structuralDifferences: (obj?.structuralDifferences || []).map(convertString),
+    transferLimitations: (obj?.transferLimitations || []).map(convertString)
+  };
+}
+
+export function convertToManagementProblemGenerationResult(obj: any): ManagementProblemGenerationResult {
+  return {
+    sourceProblemNodeId: convertString(obj?.sourceProblemNodeId),
+    problems: (obj?.problems || []).map(convertToAnalogousManagementProblem)
+  };
+}

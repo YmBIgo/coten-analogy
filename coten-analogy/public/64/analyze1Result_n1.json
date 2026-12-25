@@ -1,0 +1,784 @@
+{
+  "problemNodeId": "n1",
+  "title": "独裁を忌避するローマでの統治の課題",
+  "actors": [
+    "オクタウィアヌス（アウグストゥス）",
+    "元老院",
+    "ローマ市民・民衆",
+    "軍隊"
+  ],
+  "problem": {
+    "description": "オクタウィアヌスは、独裁をしてはならないというローマの文化と、独裁なしには乗り越えられない問題があるという矛盾の中で統治しなければならなかったと、話者は説明する。",
+    "sourceNodeIds": [
+      "n1"
+    ],
+    "basis": "speaker_view"
+  },
+  "goals": [
+    {
+      "description": "内乱後の状態を収め、平和を持続させる。",
+      "sourceNodeIds": [
+        "n10",
+        "n11"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "独裁者や王と見なされることを避けながら、統治に必要な権限と自身の権力基盤を維持する。",
+      "sourceNodeIds": [
+        "n3",
+        "n5",
+        "n11",
+        "n12"
+      ],
+      "basis": "inference"
+    },
+    {
+      "description": "元老院などの関係者との共存を図り、その行動への承認を得ながら国家を維持する。",
+      "sourceNodeIds": [
+        "n18",
+        "n67",
+        "n72"
+      ],
+      "basis": "speaker_view"
+    }
+  ],
+  "background": [
+    {
+      "description": "アントニウス打倒後、オクタウィアヌスには有力なライバルがなく、話者によれば共和政上はコンスルであった一方、強大な軍事力と莫大な富を持ち、弱体化した元老院に対して実質的に優位にあった。",
+      "sourceNodeIds": [
+        "n2"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "内乱の1世紀によって混乱と荒廃が生じ、再び内乱が起きる可能性があったと話者は説明する。",
+      "sourceNodeIds": [
+        "n11",
+        "n19"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "カエサルは終身独裁官となった後に死んでおり、話者はこれをオクタウィアヌスが同じ道を避けた理由として挙げる。",
+      "sourceNodeIds": [
+        "n4"
+      ],
+      "basis": "speaker_view"
+    }
+  ],
+  "causes": [
+    {
+      "description": "独裁を忌避する価値観と、危機を乗り越えるための集中的な権力を必要とする状況が衝突していた。",
+      "sourceNodeIds": [
+        "n1",
+        "n61"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "話者によれば、元老院は約1000名に膨張して十分に仕事ができない議員も多く、国家を運営できる水準になかった。話者はその機能低下を内乱の背景の一つとみる。",
+      "sourceNodeIds": [
+        "n19"
+      ],
+      "basis": "speaker_view"
+    }
+  ],
+  "constraints": [
+    {
+      "description": "共和政や合議制を重んじ、王や独裁者を忌避する価値観があり、露骨で急激な権力集中は反発を招きえた。",
+      "sourceNodeIds": [
+        "n1",
+        "n5",
+        "n6",
+        "n68"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "元老院を廃止すればさらに激しい内乱につながりうる一方、存続させて力が強まればオクタウィアヌス自身が攻撃される可能性もあったと、話者は考察する。",
+      "sourceNodeIds": [
+        "n18",
+        "n24"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "軍隊、市民・民衆、元老院のバランスを取り続ける必要があり、一つの関係者をないがしろにしても殺されかねなかったと話者は述べる。",
+      "sourceNodeIds": [
+        "n67",
+        "n72"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "元老院には、返上された権力や軍を統制する力がなかったと話者は説明する。属州防衛の継続も必要だった。",
+      "sourceNodeIds": [
+        "n29",
+        "n35"
+      ],
+      "basis": "speaker_view"
+    }
+  ],
+  "stakeholderInterests": [
+    {
+      "description": "オクタウィアヌスには、内乱の再発を防ぎつつ、自身の権力基盤と身の安全を確保する必要があったと話者は推測する。",
+      "sourceNodeIds": [
+        "n8",
+        "n11",
+        "n22"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "元老院は存続と名誉を保つ一方、統治・防衛のためにオクタウィアヌスの能力に依存する立場にあったと、話者は描く。",
+      "sourceNodeIds": [
+        "n18",
+        "n29",
+        "n35"
+      ],
+      "basis": "inference"
+    },
+    {
+      "description": "政治不安や疫病の下では、他のコンスルを頼りないと受け止め、アウグストゥスの就任を求める声があったと話者は説明する。",
+      "sourceNodeIds": [
+        "n53"
+      ],
+      "basis": "reported_fact"
+    },
+    {
+      "description": "軍隊は権力維持に際して配慮すべき主要勢力の一つだったが、その具体的な要求は入力に示されていない。",
+      "sourceNodeIds": [
+        "n7",
+        "n72"
+      ],
+      "basis": "speaker_view"
+    }
+  ],
+  "solutions": [
+    {
+      "name": "終身独裁官とならず、既存の権限を段階的に集める",
+      "status": "implemented",
+      "description": {
+        "description": "終身独裁官になる道を取らず、共和政に存在した複数の権限を、話者によれば国父と呼ばれるまでの29年にわたり少しずつ集めた。",
+        "sourceNodeIds": [
+          "n3",
+          "n5",
+          "n6"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "話者は、終身独裁官となったカエサルの死と、一度に大きく進めた場合の反発を避ける意図を挙げる。",
+          "sourceNodeIds": [
+            "n4",
+            "n6",
+            "n8"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "個々の権限として獲得し、小さな前進を重ねて既成事実を形成することで、単一の独裁的地位を前面に出さずに権力を集中させる。",
+          "sourceNodeIds": [
+            "n5",
+            "n6"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "intendedOutcomes": [
+        {
+          "description": "共和政の伝統との関係を保ちながら、統治に必要な権限を確立する。",
+          "sourceNodeIds": [
+            "n3",
+            "n5",
+            "n68"
+          ],
+          "basis": "inference"
+        }
+      ],
+      "actualOutcomes": [
+        {
+          "description": "話者によれば、政治・軍事・宗教の各面で他の政務官に優越する権限が束ねられた。",
+          "sourceNodeIds": [
+            "n5"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "sideEffects": [
+        {
+          "description": "制度上は権力が集中していないように見える一方、実態として一人に権力が集まったと話者たちは捉える。",
+          "sourceNodeIds": [
+            "n63"
+          ],
+          "basis": "speaker_view"
+        }
+      ]
+    },
+    {
+      "name": "関係者からの要請を待って権限を受け入れる",
+      "status": "implemented",
+      "description": {
+        "description": "元老院、民衆、軍隊などから役割を求められるまで待ち、いったん断るような態度を示した上で受け入れたと話者は説明する。",
+        "sourceNodeIds": [
+          "n3",
+          "n7"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "話者は、関係者の合意を得て反発を避ける必要があったと考察する。",
+          "sourceNodeIds": [
+            "n6",
+            "n67",
+            "n72"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "権限を自ら要求するのでなく、関係者から付与される形式にすることで、権力獲得に承認の外観を与える。",
+          "sourceNodeIds": [
+            "n7",
+            "n34"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "intendedOutcomes": [
+        {
+          "description": "権力獲得への非難や反発を抑える。",
+          "sourceNodeIds": [
+            "n6",
+            "n34"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "actualOutcomes": [
+        {
+          "description": "コンスル就任要請を断った後、職に就かずにコンスルの権限を持つことを認められたと話者は説明する。",
+          "sourceNodeIds": [
+            "n52",
+            "n53"
+          ],
+          "basis": "reported_fact"
+        }
+      ],
+      "sideEffects": []
+    },
+    {
+      "name": "コンスルの連続就任",
+      "status": "implemented",
+      "description": {
+        "description": "話者によれば、オクタウィアヌスは紀元前31年から紀元前23年までコンスルを連続して務めた。",
+        "sourceNodeIds": [
+          "n10"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "話者は、内乱後の混乱、他に有力者がいない状況、内乱再発への懸念と、自身の権力基盤を固める必要性が背景にあったと推測する。",
+          "sourceNodeIds": [
+            "n11"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "共和政の政務官職を継続して担うことで、統治における指導的立場を保つ。",
+          "sourceNodeIds": [
+            "n10",
+            "n11"
+          ],
+          "basis": "inference"
+        }
+      ],
+      "intendedOutcomes": [
+        {
+          "description": "状態を収め、平和を持続させる。",
+          "sourceNodeIds": [
+            "n10"
+          ],
+          "basis": "reported_fact"
+        }
+      ],
+      "actualOutcomes": [],
+      "sideEffects": [
+        {
+          "description": "話者によれば、連続就任は従来の共和政では認められない異例の行動だった。",
+          "sourceNodeIds": [
+            "n10"
+          ],
+          "basis": "reported_fact"
+        }
+      ]
+    },
+    {
+      "name": "プリンケプスとして市民の第一人者を称する",
+      "status": "implemented",
+      "description": {
+        "description": "オクタウィアヌスはプリンケプスを名乗り、王ではなくローマ市民の第一人者・代表という立場を示したと話者は説明する。",
+        "sourceNodeIds": [
+          "n12",
+          "n13"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "王と見なされることを避け、さまざまな関係者に配慮するための表現だったと話者は解釈する。",
+          "sourceNodeIds": [
+            "n12"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "それ自体に職権を伴わない「第一人者」という呼称によって、他の市民の上に立つ王ではないという立場を表現する。",
+          "sourceNodeIds": [
+            "n12",
+            "n13",
+            "n58"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "intendedOutcomes": [
+        {
+          "description": "王や独裁者として認識されることによる反発を避ける。",
+          "sourceNodeIds": [
+            "n12"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "actualOutcomes": [
+        {
+          "description": "プリンケプスと名乗るとともに、そのように呼ばれるようになったと話者は述べる。",
+          "sourceNodeIds": [
+            "n12"
+          ],
+          "basis": "reported_fact"
+        }
+      ],
+      "sideEffects": []
+    },
+    {
+      "name": "元老院との共存と議席削減",
+      "status": "implemented",
+      "description": {
+        "description": "元老院を存続させて敬意と名誉を与える一方、約1000名に膨張した議席を約600名に減らした。",
+        "sourceNodeIds": [
+          "n18",
+          "n20"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "話者は、廃止による内乱やカエサルのような末路を避け、機能不全の元老院を一定程度機能させる必要があったと解釈する。",
+          "sourceNodeIds": [
+            "n18",
+            "n19",
+            "n20"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "元老院を存続させてその承認を得る一方、議員数を減らして機能の再生を図る。話者は、本人に近い議員が残った可能性も推測する。",
+          "sourceNodeIds": [
+            "n18",
+            "n20",
+            "n21"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "intendedOutcomes": [
+        {
+          "description": "元老院の機能再生と、その行動に対する承認の確保。",
+          "sourceNodeIds": [
+            "n18",
+            "n20"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "actualOutcomes": [
+        {
+          "description": "議席は約600名に削減された。話者はこれを元老院の機能を再生させた措置と評価する。",
+          "sourceNodeIds": [
+            "n20",
+            "n21"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "sideEffects": [
+        {
+          "description": "本人のシンパが残ったとすれば、権力基盤の強化と分権性の低下にもつながった可能性があると話者は述べる。",
+          "sourceNodeIds": [
+            "n21"
+          ],
+          "basis": "speaker_view"
+        }
+      ]
+    },
+    {
+      "name": "元老院改革時の武装と護衛",
+      "status": "implemented",
+      "description": {
+        "description": "元老院改革の時期、アウグストゥスは鎖かたびらを着込み、剣を帯び、護衛をつけていたと話者は述べる。",
+        "sourceNodeIds": [
+          "n23"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "話者は、改革時の緊張と身の危険、カエサル殺害の前例への恐れを推測する。",
+          "sourceNodeIds": [
+            "n22",
+            "n24"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "武装と護衛によって、元老院との関係を維持しながら身体への攻撃に備える。",
+          "sourceNodeIds": [
+            "n23",
+            "n24"
+          ],
+          "basis": "inference"
+        }
+      ],
+      "intendedOutcomes": [
+        {
+          "description": "改革中の身の安全を守る。",
+          "sourceNodeIds": [
+            "n22",
+            "n23"
+          ],
+          "basis": "inference"
+        }
+      ],
+      "actualOutcomes": [],
+      "sideEffects": []
+    },
+    {
+      "name": "騎士階級から新しい役職に任命する",
+      "status": "implemented",
+      "description": {
+        "description": "元老院を残す一方、多数の騎士階級の人々を新しい役職に任命したと話者は説明する。",
+        "sourceNodeIds": [
+          "n25"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "元老院に権力が集中することを避けるため。",
+          "sourceNodeIds": [
+            "n25"
+          ],
+          "basis": "reported_fact"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "元老院以外の騎士階級にも役職を与え、役割を配分する。",
+          "sourceNodeIds": [
+            "n25",
+            "n26"
+          ],
+          "basis": "inference"
+        }
+      ],
+      "intendedOutcomes": [
+        {
+          "description": "元老院への権力集中を防ぐ。",
+          "sourceNodeIds": [
+            "n25"
+          ],
+          "basis": "reported_fact"
+        }
+      ],
+      "actualOutcomes": [],
+      "sideEffects": []
+    },
+    {
+      "name": "権力と軍の返上宣言、再付与",
+      "status": "implemented",
+      "description": {
+        "description": "紀元前27年、内戦以降保持していた権力や軍を元老院と市民団に返上すると宣言し、その後、権限を再び与えられたと話者は説明する。",
+        "sourceNodeIds": [
+          "n28",
+          "n31"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "これ以上自ら権力を獲得するように見えれば暗殺の危険が高まると考えた可能性を、話者は推測する。",
+          "sourceNodeIds": [
+            "n28"
+          ],
+          "basis": "speaker_view"
+        },
+        {
+          "description": "元老院には返された権力や軍を統制する力がなく、属州防衛のためにも統治を委ねる必要があったと話者は説明する。",
+          "sourceNodeIds": [
+            "n29",
+            "n35"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "いったん返上し、元老院側から要請されて権限を再び受けることで、実質的な権力の継続に共和政上の承認という形式を与える。",
+          "sourceNodeIds": [
+            "n31",
+            "n32",
+            "n34"
+          ],
+          "basis": "speaker_view"
+        },
+        {
+          "description": "防衛の難しい属州とその軍団の指揮を委ねられることで、当時の軍団のほぼすべてを動かせる状態になる。話者は、新たな募兵があれば関係が変わりうると留保する。",
+          "sourceNodeIds": [
+            "n32",
+            "n36",
+            "n51"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "intendedOutcomes": [
+        {
+          "description": "権力を保持しながら、露骨な独裁と見られることや暗殺の危険を避ける。",
+          "sourceNodeIds": [
+            "n28",
+            "n34"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "actualOutcomes": [
+        {
+          "description": "属州統治と属州軍団の指揮権が再付与され、コンスルの権限と合わせて基本的にすべての軍事指揮権を保持したと話者は説明する。",
+          "sourceNodeIds": [
+            "n32",
+            "n37"
+          ],
+          "basis": "reported_fact"
+        },
+        {
+          "description": "権限が戻される際、アウグストゥスの称号が与えられたと話者は述べる。",
+          "sourceNodeIds": [
+            "n33"
+          ],
+          "basis": "reported_fact"
+        }
+      ],
+      "sideEffects": [
+        {
+          "description": "共和政の外観が保たれる一方、実質的には独裁的な権力が維持されたと話者は論じる。",
+          "sourceNodeIds": [
+            "n34"
+          ],
+          "basis": "speaker_view"
+        }
+      ]
+    },
+    {
+      "name": "コンスル退任後も職権と軍事指揮権を保持する",
+      "status": "implemented",
+      "description": {
+        "description": "コンスルを退任した後も属州軍団の指揮権を保持し、護民官職には就かず護民官職権を得た。また、上級執政官格権限を取得したと話者は説明する。",
+        "sourceNodeIds": [
+          "n39",
+          "n43",
+          "n48"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [
+        {
+          "description": "退任理由として重病や政治的失敗の説明があり、同僚コンスルの陰謀事件から在職の危険を考えた可能性も話者は紹介するが、理由は不明と留保する。",
+          "sourceNodeIds": [
+            "n40",
+            "n41"
+          ],
+          "basis": "speaker_view"
+        },
+        {
+          "description": "強力な属州軍団の指揮権を保持していたため、コンスルを辞めても攻撃される危険が小さかったと話者は説明する。",
+          "sourceNodeIds": [
+            "n42"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "mechanisms": [
+        {
+          "description": "護民官職権によって元老院や政務官の決定を拒否でき、不可侵権も得たと話者は説明する。職そのものには就かず、話者によれば任期のない権限を持った。",
+          "sourceNodeIds": [
+            "n43",
+            "n44",
+            "n45",
+            "n46"
+          ],
+          "basis": "speaker_view"
+        },
+        {
+          "description": "上級執政官格権限により、元老院直轄属州を含むすべての属州に対する決定権と軍事指揮権を行使できるようになったと話者は説明する。",
+          "sourceNodeIds": [
+            "n48",
+            "n49"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "intendedOutcomes": [],
+      "actualOutcomes": [
+        {
+          "description": "話者によれば、コンスル退任後も拒否権と他の権限を合わせ、誰がコンスルになっても対抗できない優位を維持した。",
+          "sourceNodeIds": [
+            "n47"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "sideEffects": [
+        {
+          "description": "属州への権限拡大は、アウグストゥスの権力増大というより、元老院の権力をさらに減らしたと話者は捉える。",
+          "sourceNodeIds": [
+            "n49"
+          ],
+          "basis": "speaker_view"
+        }
+      ]
+    },
+    {
+      "name": "大神祇官への就任",
+      "status": "implemented",
+      "description": {
+        "description": "アウグストゥスは後に大神祇官となったと話者は述べる。",
+        "sourceNodeIds": [
+          "n54"
+        ],
+        "basis": "reported_fact"
+      },
+      "reasons": [],
+      "mechanisms": [
+        {
+          "description": "大神祇官は公的宗教活動全般を統括する宗教上の長官のような役職だと話者は説明する。",
+          "sourceNodeIds": [
+            "n54"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "intendedOutcomes": [],
+      "actualOutcomes": [],
+      "sideEffects": []
+    },
+    {
+      "name": "終身独裁官になる",
+      "status": "considered",
+      "description": {
+        "description": "終身独裁官になる道は取られなかった。話者は、なろうと思えばおそらくなれたと推測する。",
+        "sourceNodeIds": [
+          "n3",
+          "n4"
+        ],
+        "basis": "speaker_view"
+      },
+      "reasons": [
+        {
+          "description": "採用しなかった理由として、終身独裁官となったカエサルが死んだ前例を話者は挙げる。",
+          "sourceNodeIds": [
+            "n4"
+          ],
+          "basis": "speaker_view"
+        }
+      ],
+      "mechanisms": [],
+      "intendedOutcomes": [],
+      "actualOutcomes": [],
+      "sideEffects": []
+    }
+  ],
+  "overallOutcomes": [
+    {
+      "description": "話者は、複数の権限の総体として皇帝に相当する権力が成立した一方、ローマには単一の「皇帝」という法的制度があったわけではないと説明する。",
+      "sourceNodeIds": [
+        "n5",
+        "n57",
+        "n58"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "アウグストゥスは60歳頃に国父と呼ばれるようになったと話者は述べる。",
+      "sourceNodeIds": [
+        "n56"
+      ],
+      "basis": "reported_fact"
+    },
+    {
+      "description": "話者は、後にパクス・ロマーナと五賢帝の時代が訪れたことを権力集中の成果と評価する一方、約200年の繁栄の途中にも悪い時代があったと述べる。因果関係は話者の評価である。",
+      "sourceNodeIds": [
+        "n60"
+      ],
+      "basis": "speaker_view"
+    }
+  ],
+  "unresolvedProblems": [
+    {
+      "description": "元老院はプリンケプスを名乗り始めた頃から、100年、200年という長期にわたり段階的に力を失ったと話者は述べる。",
+      "sourceNodeIds": [
+        "n14"
+      ],
+      "basis": "reported_fact"
+    },
+    {
+      "description": "共和政の制度上の形式と、一人への実際の権力集中との乖離が残ったと話者たちは考察する。",
+      "sourceNodeIds": [
+        "n63"
+      ],
+      "basis": "speaker_view"
+    },
+    {
+      "description": "権力の維持には軍隊、市民・民衆、元老院との難しい利害調整が必要であり続けたと話者は説明する。",
+      "sourceNodeIds": [
+        "n72"
+      ],
+      "basis": "speaker_view"
+    }
+  ],
+  "uncertainties": [
+    "終身独裁官になれたか、また本人がその選択肢を実際に検討したかは確認されていない。n4は話者の推測である。",
+    "紀元前27年の返上宣言前に元老院議員へ根回しがあったかは確認できないと話者は留保している。",
+    "コンスル退任の理由は、重病、政治的失敗、陰謀事件をめぐるリスクなど複数の説明があり、特定されていない。",
+    "元老院議席削減で本人のシンパが残ったという説明は話者の推測であり、その程度は不明である。",
+    "元老院への敬意が本心からのものだったか、慎重な振る舞いの内面的な動機が何だったかは不明である。",
+    "コンスル連続就任について、入力は紀元前31年から紀元前23年までを「8年連続」と記すが、両端を含めた年数との関係は説明されていない。",
+    "後の繁栄をアウグストゥスの権力集中に帰する説明は話者の評価であり、入力だけでは因果関係を確定できない。"
+  ]
+}

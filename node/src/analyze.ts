@@ -1,7 +1,7 @@
 import fs from "fs/promises";
 import { convertToKnowledgeTree, convertToSingleTree, traverseTree, type KnowledgeTree } from "./converter/tree.js";
 import { openAIClient } from "./llm/openai.js";
-import { ABSTRACT_PROBLEM_PROMPT, EXTRACT_PROBLEM_STRUCTURE_PROMPT } from "./prompt/analyze.js";
+import { ABSTRACT_PROBLEM_PROMPT, EXTRACT_ANALOGY_PROMPT, EXTRACT_PROBLEM_STRUCTURE_PROMPT } from "./prompt/analyze.js";
 import { convertToAbstractResult, convertToAnalysisResult } from "./converter/analysis.js";
 
 const MIN_CHILDREN_NODES = 10;
@@ -93,6 +93,27 @@ ${JSON.stringify(analyze1Result, null, 2)}`;
     fs.writeFile(`${folderPath}/analyze2Result_${tree.id}.json`, JSON.stringify(analyze2Result, null, 2));
   } catch (error) {
     console.error("Failed to parse analyze2ResultString:", JSON.stringify(analyze2Result, null, 2));
+    console.error(error);
+    return;
+  }
+  console.log("Analysis2 completed for tree:", tree.id);
+  const analyzePrompt3 = `## 抽象化された歴史的問題構造
+
+${JSON.stringify(analyze2Result, null, 2)}`;
+  const analyze3ResultString = await openAIClient.getResponse(
+    analyzePrompt3,
+    EXTRACT_ANALOGY_PROMPT,
+    true,
+    1,
+    "gpt-6.1-terra"
+  );
+  let analyze3Result;
+  try {
+    analyze3Result = JSON.parse(analyze3ResultString);
+    console.log(analyze3Result);
+    fs.writeFile(`${folderPath}/analyze3Result_${tree.id}.json`, JSON.stringify(analyze3Result, null, 2));
+  } catch (error) {
+    console.error("Failed to parse analyze3ResultString:", analyze3ResultString);
     console.error(error);
     return;
   }
