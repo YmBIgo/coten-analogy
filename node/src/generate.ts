@@ -79,7 +79,7 @@ ${segment}`
     await fs.writeFile(`${folderPath}/${now}/knowledgeTree_${index}.json`, JSON.stringify(knowledgeTree, null, 2));
   }
 }
-const title = "【67-2】強さの先の強さへ！世界を覆いたいモンゴル帝国が次に狙うもの【COTEN RADIO モンゴル帝国襲来編2】";
-const filePath = "./data/20261224005501/1.txt";
-const folderPath = "./data/20261224005501";
+const title = "【66-4】私はみんなの第一人者！アウグストゥスの巧妙な長期支配戦略【COTEN RADIO 帝政ローマ編4】";
+const filePath = "./data/20261224235449/3.txt";
+const folderPath = "./data/20261224235449";
 main(title, filePath, folderPath);

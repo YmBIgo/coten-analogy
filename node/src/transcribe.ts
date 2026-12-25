@@ -61,6 +61,7 @@ async function splitAudio(
 export async function transcribe(
   filePath: string,
   title: string,
+  description: string,
   keywords: string[]
 ): Promise<string> {
   const buffer = await fsPromises.readFile(filePath);
@@ -87,6 +88,8 @@ export async function transcribe(
     prompt: `鎌倉時代の元寇に関する歴史解説ポッドキャスト。
     
 テーマ：${title}
+
+説明：${description}
 
 キーワード：${keywords.join(", ")}`,
     keywords: keywords,
@@ -121,14 +124,12 @@ export async function transcribe(
   return correctedTranscript;
 }
 
-async function main() {
-  // to change target file, please edit filepath and title and outputFilePath accordingly
-  const filePath = "seed/20261224005501/8_compressed.mp3";
-  const title = "【67-2】強さの先の強さへ！世界を覆いたいモンゴル帝国が次に狙うもの【COTEN RADIO モンゴル帝国襲来編2】";
+async function main(filePath: string, title: string, description: string, outputFilePath: string) {
   console.log("Title:", title);
   console.log("Generating keywords...");
   const keywordResponse = await openAIClient.getResponse(
-    `タイトル: ${title}`,
+`タイトル: ${title}
+説明: ${description}`,
     GENERATE_HISTORY_KEYWORDS_PROMPT,
     true,
   );
@@ -152,15 +153,20 @@ async function main() {
   const transcripts: string[] = [];
 
   for (const file of files) {
-    const text = await transcribe(file, title, keywords);
+    const text = await transcribe(file, title, description, keywords);
     transcripts.push(text);
   }
 
   let correctedTranscript: string = transcripts.join("\n");
 
-  const outputFilePath = `data/20261224005501/2.txt`;
   await fsPromises.mkdir(`data/20261224005501`, { recursive: true });
   await fsPromises.writeFile(outputFilePath, correctedTranscript);
 }
 
-main().catch(console.error);
+// to change target file, please edit filepath and title and description and outputFilePath accordingly
+const filePath = "seed/20261224235449/3_compressed.mp3";
+const title = "【66-4】私はみんなの第一人者！アウグストゥスの巧妙な長期支配戦略【COTEN RADIO 帝政ローマ編4】";
+const description = "皇帝に至るパッチワーク／プリンケプスへ／称号はアウグストゥス／複雑な権力の付与／独裁とは何かを考え直す／アウグストゥスについて";
+const outputFilePath = `data/20261224235449/3.txt`;
+
+main(filePath, title, description, outputFilePath).catch(console.error);

@@ -6,7 +6,7 @@
   "scripts": {
     "build": "tsc",
     "transcribe": "node ./dist/transcribe.js",
-    "start": "node ./dist/generate.js",
+    "generate": "node ./dist/generate.js",
     "analyze": "node ./dist/analyze.js"
   },
   "keywords": [],

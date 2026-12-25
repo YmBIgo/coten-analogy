@@ -4,9 +4,9 @@ import { openAIClient } from "./llm/openai.js";
 import { ABSTRACT_PROBLEM_PROMPT, EXTRACT_PROBLEM_STRUCTURE_PROMPT } from "./prompt/analyze.js";
 import { convertToAbstractResult, convertToAnalysisResult } from "./converter/analysis.js";
 
-const MIN_CHILDREN_NODES = 30;
+const MIN_CHILDREN_NODES = 10;
 
-async function main(title: string, filePath: string, folderPath: string) {
+async function main(filePath: string, folderPath: string) {
   let knowledgeTree = {} as KnowledgeTree;
   try {
     const knowledeTreeString = await fs.readFile(filePath, "utf-8");
@@ -67,12 +67,13 @@ ${JSON.stringify(convertToKnowledgeTree(tree), null, 2)}`;
     analyze1Result = JSON.parse(analyze1ResultString);
     analyze1Result = convertToAnalysisResult(analyze1Result);
     // console.log(analyze1Result);
+    await fs.writeFile(`${folderPath}/analyze1Result_${tree.id}.json`, JSON.stringify(analyze1Result, null, 2));
   } catch (error) {
     console.error("Failed to parse analyze1ResultString:", analyze1ResultString);
     console.error(error);
     return;
   }
-  console.log("Analysis completed for tree:", tree.id);
+  console.log("Analysis1 completed for tree:", tree.id);
 //   console.log("Analysis result:", JSON.stringify(analyze1Result, null, 2));
   const analyzePrompt2 = `## 歴史的な問題解決事例を構造化したデータ
   
@@ -89,13 +90,13 @@ ${JSON.stringify(analyze1Result, null, 2)}`;
     analyze2Result = JSON.parse(analyze2ResultString);
     analyze2Result = convertToAbstractResult(analyze2Result);
     console.log(analyze2Result);
+    fs.writeFile(`${folderPath}/analyze2Result_${tree.id}.json`, JSON.stringify(analyze2Result, null, 2));
   } catch (error) {
     console.error("Failed to parse analyze2ResultString:", JSON.stringify(analyze2Result, null, 2));
     console.error(error);
     return;
   }
 }
-const title = "【67-2】強さの先の強さへ！世界を覆いたいモンゴル帝国が次に狙うもの【COTEN RADIO モンゴル帝国襲来編2】";
-const filePath = "./data/20261224005501/1798105563810/knowledgeTree_31.json";
-const folderPath = "./data/20261224005501/1798105563810";
-main(title, filePath, folderPath);
+const filePath = "./data/20261224235449/1798125039195/knowledgeTree_30.json";
+const folderPath = "./data/20261224235449/1798125039195";
+main(filePath, folderPath);
