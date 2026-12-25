@@ -164,9 +164,9 @@ async function main(filePath: string, title: string, description: string, output
 }
 
 // to change target file, please edit filepath and title and description and outputFilePath accordingly
-const filePath = "seed/20261224230019/11_compressed.mp3";
-const title = "【64-12】辞表？西郷が？バグだらけの明治政府β版 〜征韓論をめぐる亀裂〜【COTEN RADIO 西郷隆盛編12】";
-const description = "主要陣は海外視察に、「留守」政府の改革／久光と西郷のわだかまり／征韓論と西郷の心中／上奏を巡る命がけのやりとり／薩摩勢大勢辞職、高まる氏族の不満";
-const outputFilePath = `data/20261224230019/11.txt`;
+const filePath = "seed/20261225204911/10.mp3";
+const title = "黙れダグラス！無名弁護士リンカンの挑戦状 〜全米を分つ奴隷制拡大論争〜【COTEN RADIO リンカン編11】";
+const description = "変わるイリノイの情勢／リンカンvsダグラス、激しい論争／政治家リンカンの本音と建前／ジョン・ブラウン襲撃事件／リンカン大統領当選／続々離脱州、南部連合結成";
+const outputFilePath = `data/20261225204911/10.txt`;
 
 main(filePath, title, description, outputFilePath).catch(console.error);

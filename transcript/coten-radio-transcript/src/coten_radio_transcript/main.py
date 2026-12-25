@@ -14,7 +14,7 @@ print("エピソード数:", len(feed.entries))
 entries = []
 
 for entry in feed.entries:
-    if ("66-" not in entry.title):
+    if ("62-" not in entry.title):
         continue
     print(entry.title)
     print(entry.enclosures[0].href)
